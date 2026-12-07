@@ -1,0 +1,29 @@
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+
+# PlatformIO build files
+.pio/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Personal VS Code workspace settings
+**/.vscode/settings.json
