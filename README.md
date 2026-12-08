@@ -12,29 +12,29 @@
 
 <!-- Repository actions -->
 <p align="center">
-  <a href="https://github.com/DManna-GHUB/Rubiks_Cube_Hardware_Key_Encryptor"><img src="docs/badges/repository.svg" alt="View Repository" width="250" height="48"></a>&nbsp;
-  <a href="https://github.com/DManna-GHUB/Rubiks_Cube_Hardware_Key_Encryptor/issues"><img src="docs/badges/report-issue.svg" alt="Report an Issue" width="250" height="48"></a>&nbsp;
-  <a href="https://github.com/DManna-GHUB/Rubiks_Cube_Hardware_Key_Encryptor/releases"><img src="docs/badges/release.svg" alt="Release v1.0.1" width="250" height="48"></a>
+  <a href="https://github.com/DManna-GHUB/Rubiks_Cube_Hardware_Key_Encryptor"><img src="docs/badges/repository.svg" alt="View repository" width="180" height="36"></a>&nbsp;
+  <a href="https://github.com/DManna-GHUB/Rubiks_Cube_Hardware_Key_Encryptor/issues"><img src="docs/badges/report-issue.svg" alt="Report an issue" width="180" height="36"></a>&nbsp;
+  <a href="https://github.com/DManna-GHUB/Rubiks_Cube_Hardware_Key_Encryptor/releases"><img src="docs/badges/release.svg" alt="Release v1.0.1" width="180" height="36"></a>
 </p>
 
 <!-- Section navigation -->
 <p align="center">
-  <a href="#system-overview"><img src="docs/badges/overview.svg" alt="Overview" width="220" height="44"></a>&nbsp;
-  <a href="#cube-state-validation"><img src="docs/badges/validation.svg" alt="Validation" width="220" height="44"></a>&nbsp;
-  <a href="#arduino-hardware-system"><img src="docs/badges/arduino.svg" alt="Arduino" width="220" height="44"></a>&nbsp;
-  <a href="#installation--execution"><img src="docs/badges/setup.svg" alt="Setup" width="220" height="44"></a>
+  <a href="#system-overview"><img src="docs/badges/overview.svg" alt="Overview" width="180" height="36"></a>&nbsp;
+  <a href="#cube-state-validation"><img src="docs/badges/validation.svg" alt="Validation" width="180" height="36"></a>&nbsp;
+  <a href="#arduino-hardware-system"><img src="docs/badges/arduino.svg" alt="Arduino" width="180" height="36"></a>&nbsp;
+  <a href="#installation--execution"><img src="docs/badges/setup.svg" alt="Setup" width="180" height="36"></a>
 </p>
 
 <!-- Technology stack -->
 <p align="center">
-  <a href="https://docs.python.org/3.11/"><img src="docs/badges/python-3.11.svg" alt="Python 3.11" width="220" height="44"></a>&nbsp;
-  <a href="https://docs.opencv.org/"><img src="docs/badges/opencv.svg" alt="OpenCV" width="220" height="44"></a>&nbsp;
-  <a href="https://pytorch.org/"><img src="docs/badges/pytorch.svg" alt="PyTorch" width="220" height="44"></a>&nbsp;
-  <a href="https://developer.nvidia.com/cuda-toolkit"><img src="docs/badges/nvidia-cuda.svg" alt="NVIDIA CUDA" width="220" height="44"></a>
+  <img src="docs/badges/python-3.11.svg" alt="Python 3.11" width="180" height="36">&nbsp;
+  <img src="docs/badges/opencv.svg" alt="OpenCV" width="180" height="36">&nbsp;
+  <img src="docs/badges/pytorch.svg" alt="PyTorch" width="180" height="36">&nbsp;
+  <img src="docs/badges/nvidia-cuda.svg" alt="NVIDIA CUDA" width="180" height="36">
   <br><br>
-  <a href="https://nodejs.org/"><img src="docs/badges/nodejs.svg" alt="Node.js" width="220" height="44"></a>&nbsp;
-  <a href="https://www.npmjs.com/package/cubecode"><img src="docs/badges/cubecode-1.0.4.svg" alt="CubeCode 1.0.4" width="220" height="44"></a>&nbsp;
-  <a href="https://platformio.org/"><img src="docs/badges/platformio.svg" alt="PlatformIO" width="220" height="44"></a>
+  <img src="docs/badges/nodejs.svg" alt="Node.js" width="180" height="36">&nbsp;
+  <img src="docs/badges/cubecode-1.0.4.svg" alt="CubeCode 1.0.4" width="180" height="36">&nbsp;
+  <img src="docs/badges/platformio.svg" alt="PlatformIO" width="180" height="36">
 </p>
 
 ---
