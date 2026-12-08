@@ -39,6 +39,7 @@
 
 ---
 
+
 ## System overview
 
 The **Rubik's Cube Hardware Key Encryptor** is a hardware–software prototype that explores the use of a conventional 3×3 Rubik's Cube as a physical medium for digital data encoding and recovery. It brings together camera-based colour recognition, HSV image processing, PyTorch tensor operations with optional NVIDIA CUDA acceleration, mathematical cube-state validation, CubeCode integration, serial communication, and an Arduino-controlled electromechanical system.
