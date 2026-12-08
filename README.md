@@ -402,7 +402,7 @@ Initial sticker detection was inconsistent under changing illumination and camer
 
 ### Unexpected electrical short in the turret assembly
 
-A particularly time-consuming fault occurred when the physical body of the IR proximity sensor circuit touched the metal body of a laser module. The contact caused a short/intermittent electrical fault that took several hours of troubleshooting to isolate. The two bodies were separated using black electrical insulation tape, and the wiring arrangement was corrected. This highlighted the importance of mechanical clearance, insulation, strain relief, and checking for unintended conductive contact between adjacent modules.
+A particularly time-consuming fault occurred when the physical body of the IR proximity sensor circuit touched the metal body of a laser module. The contact caused a short/intermittent electrical fault that took several hours of troubleshooting to isolate. The two bodies were separated using black electrical insulation tape, and the wiring arrangement was corrected.
 
 ### OpenCV mouse-callback issue
 
