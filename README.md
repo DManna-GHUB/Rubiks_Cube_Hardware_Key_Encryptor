@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="docs/images/Rubik%27s%20Cube%20Encryptor_1.png" alt="Rubik's Cube Hardware Key Encryptor project logo" width="250">
 </p>
@@ -9,28 +8,33 @@
   <strong>A physical data-encoding and recovery system built with computer vision and cube code to activate subsystems.</strong>
 </p>
 
+---
+
+<!-- Repository actions -->
 <p align="center">
-  <a href="https://github.com/DManna-GHUB/Rubiks_Cube_Hardware_Key_Encryptor"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-0B5CAD?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View repository"></a>&nbsp;
-  <a href="https://github.com/DManna-GHUB/Rubiks_Cube_Hardware_Key_Encryptor/issues"><img src="https://img.shields.io/badge/REPORT_ISSUE-2563EB?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Report an issue"></a>&nbsp;
-  <a href="https://github.com/DManna-GHUB/Rubiks_Cube_Hardware_Key_Encryptor/releases"><img src="https://img.shields.io/badge/RELEASE-V1.0.1-0891B2?style=for-the-badge" alt="Release v1.0.1"></a>
+  <a href="https://github.com/DManna-GHUB/Rubiks_Cube_Hardware_Key_Encryptor"><img src="docs/badges/repository.svg" alt="View Repository" width="250" height="48"></a>&nbsp;
+  <a href="https://github.com/DManna-GHUB/Rubiks_Cube_Hardware_Key_Encryptor/issues"><img src="docs/badges/report-issue.svg" alt="Report an Issue" width="250" height="48"></a>&nbsp;
+  <a href="https://github.com/DManna-GHUB/Rubiks_Cube_Hardware_Key_Encryptor/releases"><img src="docs/badges/release.svg" alt="Release v1.0.1" width="250" height="48"></a>
 </p>
 
+<!-- Section navigation -->
 <p align="center">
-  <a href="#system-overview"><img src="https://img.shields.io/badge/OVERVIEW-0EA5E9?style=for-the-badge" alt="Overview"></a>&nbsp;
-  <a href="#cube-state-validation"><img src="https://img.shields.io/badge/VALIDATION-2563EB?style=for-the-badge" alt="Validation"></a>&nbsp;
-  <a href="#arduino-hardware-system"><img src="https://img.shields.io/badge/ARDUINO-0D9488?style=for-the-badge&amp;logo=arduino&amp;logoColor=white" alt="Arduino"></a>&nbsp;
-  <a href="#installation--execution"><img src="https://img.shields.io/badge/SETUP-475569?style=for-the-badge" alt="Setup"></a>
+  <a href="#system-overview"><img src="docs/badges/overview.svg" alt="Overview" width="220" height="44"></a>&nbsp;
+  <a href="#cube-state-validation"><img src="docs/badges/validation.svg" alt="Validation" width="220" height="44"></a>&nbsp;
+  <a href="#arduino-hardware-system"><img src="docs/badges/arduino.svg" alt="Arduino" width="220" height="44"></a>&nbsp;
+  <a href="#installation--execution"><img src="docs/badges/setup.svg" alt="Setup" width="220" height="44"></a>
 </p>
 
+<!-- Technology stack -->
 <p align="center">
-  <a href="https://docs.python.org/3.11/"><img src="https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python 3.11" height="28"></a>&nbsp;
-  <a href="https://docs.opencv.org/"><img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" height="28"></a>&nbsp;
-  <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" height="28"></a>&nbsp;
-  <a href="https://developer.nvidia.com/cuda-toolkit"><img src="https://img.shields.io/badge/NVIDIA_CUDA-76B900?style=for-the-badge&amp;logo=nvidia&amp;logoColor=white" alt="NVIDIA CUDA" height="28"></a>
+  <a href="https://docs.python.org/3.11/"><img src="docs/badges/python-3.11.svg" alt="Python 3.11" width="220" height="44"></a>&nbsp;
+  <a href="https://docs.opencv.org/"><img src="docs/badges/opencv.svg" alt="OpenCV" width="220" height="44"></a>&nbsp;
+  <a href="https://pytorch.org/"><img src="docs/badges/pytorch.svg" alt="PyTorch" width="220" height="44"></a>&nbsp;
+  <a href="https://developer.nvidia.com/cuda-toolkit"><img src="docs/badges/nvidia-cuda.svg" alt="NVIDIA CUDA" width="220" height="44"></a>
   <br><br>
-  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" height="28"></a>&nbsp;
-  <a href="https://www.npmjs.com/package/cubecode"><img src="https://img.shields.io/badge/CubeCode-1.0.4-16A34A?style=for-the-badge" alt="CubeCode 1.0.4" height="28"></a>&nbsp;
-  <a href="https://platformio.org/"><img src="https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&amp;logo=platformio&amp;logoColor=white" alt="PlatformIO" height="28"></a>
+  <a href="https://nodejs.org/"><img src="docs/badges/nodejs.svg" alt="Node.js" width="220" height="44"></a>&nbsp;
+  <a href="https://www.npmjs.com/package/cubecode"><img src="docs/badges/cubecode-1.0.4.svg" alt="CubeCode 1.0.4" width="220" height="44"></a>&nbsp;
+  <a href="https://platformio.org/"><img src="docs/badges/platformio.svg" alt="PlatformIO" width="220" height="44"></a>
 </p>
 
 ---
