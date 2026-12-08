@@ -1,0 +1,19 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="48" viewBox="0 0 250 48">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#568bfa"/>
+      <stop offset=".5" stop-color="#3068df"/>
+      <stop offset="1" stop-color="#204bb5"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="248" height="46" rx="7" fill="url(#bg)" stroke="#9bbaff" stroke-opacity=".7"/>
+  <path d="M8 2H242Q248 2 248 8V23H2V8Q2 2 8 2Z" fill="url(#shine)"/>
+  <path d="M17 13H32Q35 13 35 16V26Q35 29 32 29H26L21 34V29H17Q14 29 14 26V16Q14 13 17 13Z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M24.5 18V23M24.5 26V26.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <text x="45" y="29" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing=".8">REPORT AN ISSUE</text>
+</svg>
