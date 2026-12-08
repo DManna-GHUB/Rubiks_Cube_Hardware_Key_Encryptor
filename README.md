@@ -437,7 +437,7 @@ The phone's USB camera mode may appear under a different camera index on differe
 
 ## Safety
 
-The prototype includes visible laser modules. Never direct a beam toward a person, animal, vehicle, aircraft, reflective surface, or anyone's eyes. Do not look into a beam or its reflection. Keep the optical path enclosed, use a suitable beam stop, and disconnect power while adjusting the assembly. For classroom or public demonstrations, LED substitutes are preferable unless the laser path is safely contained. The turret is an educational electromechanical demonstrator.
+The prototype includes visible laser modules. Never direct a beam toward a person, animal, vehicle, aircraft, reflective surface, or anyone's eyes. Do not look into a beam or its reflection. Keep the optical path enclosed, use a suitable beam stop, and disconnect power while adjusting the assembly. The turret is an electromechanical demonstrator.
 
 ## Complete prototype
 
