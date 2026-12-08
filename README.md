@@ -271,6 +271,28 @@ Set `TEST_MODE = True` in `main_scanner_cuda.py` to preview the interface withou
 
 Python packages are listed in `requirements.txt`. The Node.js dependency is declared in `package.json` and locked in `package-lock.json`; `cubecode` version `1.0.4` was present in the documented dependency check.
 
+---
+
+<h2 align="center">Live Demonstration</h2>
+
+<p align="center">
+  Explore the Rubik's Cube Hardware Key Encryptor in action.
+  Visit the project's Instagram post for a visual demonstration of the
+  physical prototype, hardware integration, and system implementation.
+</p>
+
+<p align="center">
+  <a href="https://www.instagram.com/p/DdXGxPHAK7x/?lqvp=NWZwemtuMWh6ZHZq">
+    <img src="https://img.shields.io/badge/INSTAGRAM-WATCH_LIVE_DEMONSTRATION-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Watch Live Demonstration on Instagram">
+  </a>
+</p>
+
+<p align="center">
+  <strong>See the prototype for more information.</strong>
+</p>
+
+---
+
 ## Repository structure
 
 ```text
