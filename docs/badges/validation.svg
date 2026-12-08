@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="36" viewBox="0 0 180 36" role="img" aria-label="VALIDATION">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#285CCB" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#285CCB"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.19"/>
+      <stop offset="0.52" stop-color="#FFFFFF" stop-opacity="0.035"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="178.5" height="34.5" rx="5.5" fill="url(#bg)" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="1"/>
+  <path d="M6.25 1.25H173.75A5 5 0 0 1 178.75 6.25V17H1.25V6.25A5 5 0 0 1 6.25 1.25Z" fill="url(#gloss)"/>
+  <g transform="translate(9 9)" fill="none" stroke="#FFFFFF" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="m9 1.8 6 2.4v4.6c0 3.1-2.2 5.3-6 7.4-3.8-2.1-6-4.3-6-7.4V4.2l6-2.4Z"/><path d="m5.8 8.8 2.1 2.1 4.2-4.2"/></g>
+  <path d="M34 7V29" stroke="#FFFFFF" stroke-opacity="0.22"/>
+  <text x="43" y="22.1" fill="#FFFFFF" font-family="Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.45">VALIDATION</text>
+</svg>
